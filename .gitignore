@@ -1,0 +1,7 @@
+.vercel
+.env*
+
+.env*
+.dev.vars*
+.vercel/
+node_modules/
